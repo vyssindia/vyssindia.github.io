@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://vyss.in/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -52,7 +52,7 @@
   </url>
   <url>
     <loc>https://vyss.in/yojana/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -67,7 +67,7 @@
   </url>
   <url>
     <loc>https://vyss.in/yojana/prashikshan/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -148,6 +148,21 @@
   <url>
     <loc>https://vyss.in/yojana/lamp-fellowship-2027-28/</loc>
     <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vyss.in/yojana/divyang/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vyss.in/yojana/mshfdc-mobile-shop-e-vehicle/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vyss.in/yojana/on-changemakers-fellowship/</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>
