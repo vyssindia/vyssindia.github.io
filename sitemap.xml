@@ -152,7 +152,7 @@
   </url>
   <url>
     <loc>https://vyss.in/yojana/divyang/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -173,6 +173,11 @@
   <url>
     <loc>https://vyss.in/yojana/shasakiya-vastigrih-pravesh/</loc>
     <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vyss.in/yojana/divyang-16-yojana-jilha-varshik/</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>
