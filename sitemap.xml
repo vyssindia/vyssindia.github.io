@@ -67,7 +67,7 @@
   </url>
   <url>
     <loc>https://vyss.in/yojana/prashikshan/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -168,6 +168,16 @@
   <url>
     <loc>https://vyss.in/yojana/mpbcdc-sc-swayamrojgar/</loc>
     <lastmod>2026-12-16</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vyss.in/yojana/hcltech-techbee-trti/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vyss.in/yojana/trti-tata-iis-free-courses/</loc>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>
